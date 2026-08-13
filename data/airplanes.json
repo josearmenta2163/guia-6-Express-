@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "modelo": "Boeing 737",
+    "matricula": "HK-2026",
+    "capacidadMaxima": 180,
+    "fabricante": "Boeing"
+  }
+]

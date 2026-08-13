@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "nombre": "santiago Rodriguez",
+    "licencia": "LIC-001",
+    "horasVuelo": 2500,
+    "estado": "Activo"
+  }
+]

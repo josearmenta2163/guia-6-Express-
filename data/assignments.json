@@ -1,0 +1,9 @@
+[
+  {
+    "idAsignacion": 1,
+    "idPiloto": 1,
+    "idAvion": 1,
+    "fechaVuelo": "2026-08-20",
+    "rutaAsignada": "Bogotá - Medellín"
+  }
+]
